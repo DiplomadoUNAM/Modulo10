@@ -1,0 +1,20 @@
+{
+    "name": "jorgerr/modulo10",
+    "description": "Codigo del Modulo 10 del Diplomado",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Jorgerr\\Modulo10\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Jorge Reyna R.",
+            "email": "jorgerey50@comunidad.unam.mx"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "psy/psysh": "^0.12.24"
+    }
+}
