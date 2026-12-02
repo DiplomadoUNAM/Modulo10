@@ -1,7 +1,7 @@
 <?php
 
 session_start();
-$errores  = $_SESSION['errores']  ?? '';
+$errores  = $_SESSION['errores']  ?? [];
 $nombre = $_SESSION['nombre'] ?? '';
 $correo = $_SESSION['correo'] ?? '';
 $edad   = $_SESSION['edad'] ?? '';
