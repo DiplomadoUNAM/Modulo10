@@ -66,9 +66,9 @@ if (isset($_GET['q'])) {
             </tr>
             <?php foreach($registros as $r): ?>
             <tr>
-                <td><?php echo $r['id_usuario']; ?></td>
-                <td><?php echo $r['contenido']; ?></td>
-                <td><?php echo $r['created_at']; ?></td>
+                <td><?php echo htmlspecialchars($r['id_usuario']); ?></td>
+                <td><?php echo htmlspecialchars($r['contenido']); ?></td>
+                <td><?php echo htmlspecialchars($r['created_at']); ?></td>
                 <td><?php echo $r['updated_at']; ?></td>
             </tr>    
             <?php endforeach; ?>
