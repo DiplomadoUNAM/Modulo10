@@ -21,7 +21,7 @@ $variablesSesion = ini_get_all('session');
             <th>Valor Actual</th>
         </tr>
         <?php foreach($variablesSesion as $key => $value): ?>
-            <?php if(str_starts_with($key, 'session.use_') || str_starts_with($key, 'session.cookie')): ?>
+            <?php if(str_starts_with($key, 'session.use_') || str_starts_with($key, 'session.cookie') || str_starts_with($key, 'session.gc_maxlifetime')): ?>
                 <tr>
                     <td><?php echo htmlspecialchars($key); ?></td>
                     <td><?php echo var_dump($value['local_value']); ?></td>
