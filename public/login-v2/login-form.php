@@ -67,6 +67,8 @@ unset($_SESSION['error'], $_SESSION['usr_email_previo']);
             <button type="reset">Cancelar</button>
         </p>
     </form>
-    
+    <p>
+        <a href="./registro-form.php">¿No Tienes Cuenta? Regístrate Aquí</a>
+    </p>
 </body>
 </html>
